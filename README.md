@@ -1,1 +1,9 @@
-# learning_app
+# Учёба
+
+Семейное приложение для занятий. Первый предмет: Spelling, слова уровня 5–7 класса.
+
+Установка на Android 8 и новее: [скачать app.apk](https://github.com/shapiro1987-sys/learning_app/raw/main/app.apk)
+
+`update.json` и `packs/` это подписанные обновления интерфейса и слов, приложение забирает их само.
+
+Рисунки: [Noto Emoji](https://github.com/googlefonts/noto-emoji), Google, Apache 2.0. Шрифты: Onest и Andika, SIL OFL.
