@@ -1,8 +1,8 @@
-# Learning App
+# Spelling_app
 
 Семейное приложение для занятий. Первый предмет: Spelling, слова уровня 5–7 класса.
 
-Установка на Android 8 и новее: [скачать Learning App.apk](https://github.com/shapiro1987-sys/learning_app/raw/main/Learning%20App.apk)
+Установка на Android 8 и новее: [скачать Spelling_app.apk](https://github.com/shapiro1987-sys/spelling_app_s/raw/main/Spelling_app.apk)
 
 `app.apk` это тот же файл, он нужен автообновлению.
 
